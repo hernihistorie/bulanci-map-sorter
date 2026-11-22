@@ -64,7 +64,7 @@ Some of the metadata is visible on the website, some of them are used for filter
 There is a YAML file with all the people and clans, that created maps or websites. This yaml uses severall attributes:
 - **alias**: Alias of the author
   - **visible**: Is the alias shown??
-- **web**: ID of a website created or co-created by the author.
+- **web**: Shortened URL of a website created or co-created by the author, as used as a key in `web_metadata.yaml`.
 - **description_cs**: Description of the author in czech.
 - **description_en**: Description of the author in english.
 - **clan**: If the described entity is a clan, the attribute is boolean **true**. If the entity is a part o a clan, than the attribute is a string with the name of the clan.

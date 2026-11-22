@@ -100,7 +100,6 @@ sweb.cz/pisinger:
   - poetry: true
   - history: false
   - game-download: true
-  - official-web: false
 - community:
   - clan: false
   - tournaments: true
@@ -312,7 +311,7 @@ strankabulanku.wz.cz:
 bulanci.webzdarma.cz:
 - id: 13
 - shown-name: ANNIHIL@TORS
-- canon_url: "https://web.archive.org/web/http://bulanci.webzdarma.cz/index.php"
+- canon_url: "https://web.archive.org/web/20050319053555/http://bulanci.webzdarma.cz/index.php"
 - description_cs: Pouze ve fragmentech dochovaný web bulánčího klanu s názvem Annihilators.
 - description_en: A website of the <i>Bulánci</i> clan Annihilators, preserved only in fragments.
 - startYear: 2005
@@ -359,7 +358,7 @@ bulanci.mysteria.cz:
   - own-levels: false
   - levels-of-other: false
 
-bulanciborn.estranky.cz:
+bulancibom.estranky.cz:
 - id: 15
 - shown-name: null
 - canon_url: "https://web.archive.org/web/20070714174248/http://www.bulancibom.estranky.cz/"
@@ -1237,7 +1236,7 @@ bulanci2.wbl.sk:
 mostly-harmless.estranky.cz:
 - id: 52
 - shown-name: Mostly Harmlessův blog
-- canon_url: "web.archive.org/web/20070513032236/http://www.mostly-harmless.estranky.cz/clanky/download/levely-do-hry-bulanci"
+- canon_url: "https://web.archive.org/web/20070513032236/http://www.mostly-harmless.estranky.cz/clanky/download/levely-do-hry-bulanci"
 - description_cs: Blog věnovaný různým zájmům autora. <i>Bulánci</i> zde představují pouze okrajové téma a je jim věnován jen jeden příspěvek.
 - description_en: A blog dedicated to the author's various interests. <i>Bulánci</i> are only a minor topic on the blog and are covered in just one post.
 - startYear: 2006
