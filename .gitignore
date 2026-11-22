@@ -1,2 +1,4 @@
 __pycache__
 rclone.conf
+.ruffle/
+.wayback_cache/

@@ -114,3 +114,22 @@ The resulting images are saved as `.png` files in the `maps_images` folder.
 This script generates an HTML table from all `.json` metadata files. The table contains selected metadata and preview images of the maps.
 
 The generated HTML file must be opened in a web browser for browsing.
+
+---
+
+## Web screenshoter
+
+`screenshot_webs.py` takes an 800×600 screenshot of every website in `web_metadata.yaml` and saves it to `web_images/{id}.png`.
+
+```bash
+uv run playwright install chromium   # first time only
+uv run python screenshot_webs.py            # sites without a screenshot yet
+uv run python screenshot_webs.py 2 14       # re-take specific ids
+uv run python screenshot_webs.py --force    # re-take everything
+```
+
+The page is rendered from the `canon_url` capture without the Wayback Machine toolbar: the browser opens the *original* URL and every request is redirected to the raw (`id_`) archived copy from the same date, so nothing is loaded from today's web. Flash is rendered with [Ruffle](https://ruffle.rs/). Files missing from the archive stay missing (broken images, empty Flash boxes).
+
+Requests to the Wayback Machine identify themselves as `Czechoslovak Game Archive Bot (herniarchiv.cz, info@herniarchiv.cz)`. The Wayback Machine temporarily refuses connections from clients that make too many requests, so the script is deliberately slow and caches all archive responses in `.wayback_cache/` (re-taking screenshots is then fast).
+
+If an automatic screenshot is not good enough (Flash that Ruffle can't handle, content missing from the archive, …), save a hand-made one as `web_images/{id}_manual.png`. It takes precedence over the automatic one and the script won't touch that site anymore; `web_image_path(id)` returns the right file.
