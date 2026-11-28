@@ -117,6 +117,22 @@ The generated HTML file must be opened in a web browser for browsing.
 
 ---
 
+## Map files and deployment
+
+The `.eap` files in `_MAPS_` aren't in git. They live on coruscant (the NAS), and the website (haweb) serves them from there through hhbox. `maps_files.json` describes them for the website: for every file in `_MAPS_`, its size and its CRC32, MD5, SHA-1, SHA-256 and BLAKE3.
+
+```bash
+uv run python maps_files.py                    # regenerate maps_files.json after changing _MAPS_
+uv run python maps_files.py --check DIR        # check a copy of the maps against maps_files.json
+uv run python maps_files.py --check DIR --sizes-only
+uv run python deploy_maps.py --dry-run         # what would be uploaded to coruscant
+uv run python deploy_maps.py                   # upload to coruscant and verify
+```
+
+`deploy_maps.py` uploads only if `_MAPS_` matches `maps_files.json`. It sends the files with rsync over SSH as you to `~/bulanci-maps-upload/` on `nas.herniarchiv.cz`, then uses `sudo` (which may ask for your password) to copy them to their place, read-only for everyone else, and check every file's SHA-256 there. Only changed files are sent, so later uploads are quick. If the check fails, run it again with `--checksum` to compare file contents instead of sizes and times.
+
+---
+
 ## Web screenshoter
 
 `screenshot_webs.py` takes an 800×600 screenshot of every website in `web_metadata.yaml` and saves it to `web_images/{id}.png`.
