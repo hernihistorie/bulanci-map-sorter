@@ -2,7 +2,7 @@
     "guid": "4AB5F6F3-81C0-4C99-930C-364E007131BB",
     "name": "Baywatch",
     "privacy": "visible",
-    "nsfw": false,
+    "nsfw": true,
     "year": 2006,
     "description": "",
     "description_source": "s-clan.wz.cz/levelyvase.php",
