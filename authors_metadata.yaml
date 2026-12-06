@@ -10,6 +10,10 @@ adam:
 - alias: ADAM
   visible: false
 
+Aleš Petěra:
+- alias: Aleš
+  visible: true
+
 Ametis:
 - web: bulani.wbs.cz
 - alias: ametis
@@ -375,6 +379,10 @@ Luk H:
 
 Lukáš Holeczy:
 - alias: Holi
+  visible: true
+
+Lukáš Huszár:
+- alias: Lukes
   visible: true
 
 Lukáš Medvecký:
