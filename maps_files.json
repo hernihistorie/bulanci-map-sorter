@@ -23,6 +23,134 @@
         "sha256": "2be9569f82ef46b55d5ca63feb2e01a45c82cb84a77a642575b5daf7f93208be",
         "size": 4948977
     },
+    "04 Herdek_fileQ.eap": {
+        "blake3": "04bba2592a4ac33072787164520ee0fad49444681717c32cd76fe86b201649c1",
+        "crc32": "fc17dbe2",
+        "md5": "96d591a63648c7f75c12354633291d9d",
+        "sha1": "b17999abc4e77af5a362eff2f944e2a5f5b72d37",
+        "sha256": "3009e8ef3382411a1299ee8c22076d8b18eff81450ad9bb2545bfb2b193cd0f0",
+        "size": 1829987
+    },
+    "05 HELLojewsky.eap": {
+        "blake3": "79a2a7614fe620ba8deb0ce46c7c6d17f1db50069faaec8bb9cf8507ef50ac0d",
+        "crc32": "97ed0c45",
+        "md5": "f5dfe1ddb7a13fad34ddd5f010307219",
+        "sha1": "cfe40c13dc985561cb52aacde1283456aede3e2c",
+        "sha256": "9204e9c659764d4abbe4141cb8fcc8402ca8ff93c6990c758205aae6110d08bc",
+        "size": 3256099
+    },
+    "06 Zimoslaw.eap": {
+        "blake3": "6bf4c49f62c469e3c2c9a90aa903d92510fefe1062f189262879db3b228be13d",
+        "crc32": "71a9e5cf",
+        "md5": "06130cc279d9c5cbbfb88b0f384b11e7",
+        "sha1": "1e0a220aa2f42b3b945cd62f2f84af52162991ae",
+        "sha256": "490cbb0d1c53fc090fd9fc9bf4836f9e9def79b2ae4c1ffec55bc1ee48c500c6",
+        "size": 1800381
+    },
+    "07 Hrbituj svedomi.eap": {
+        "blake3": "b401d602f783cb82d7b39933f91b6cbc0df739cf44d49e003dcd58a10dd7bfd8",
+        "crc32": "7e1197bb",
+        "md5": "9d699c0a8126314f146a0a497e1ccf11",
+        "sha1": "9a91da3f42d2693dd788475dc2e3c5a09eb51e32",
+        "sha256": "f42592664795169fc7eec34600d22163f487c629a5d0bf25c52225a8b8a0e033",
+        "size": 2939335
+    },
+    "08 BarbYatka.eap": {
+        "blake3": "a975bce9b868e6111fa5bab7b1b6d5833672512e71f6362c12cd7ec684055b2a",
+        "crc32": "31b791c1",
+        "md5": "e4db5f22c01972f1c949fd5cb608e9c5",
+        "sha1": "8605a584bac9022813b02a0b9da93a0ab352525a",
+        "sha256": "635edb0fb87996f16e96975ec5484c9d615d80b2ca44b9a23737fee4698b3e85",
+        "size": 1949449
+    },
+    "09 Valecneni.eap": {
+        "blake3": "41ccd0b14bf941aa786d098781e81c2f99f4fff0f56df70b6b2a2e11dc780fae",
+        "crc32": "bca43870",
+        "md5": "24a70055f50a8c14c0d1788689f88015",
+        "sha1": "b983959c7981b966e90d94b1f3d347b50bc7ef1d",
+        "sha256": "1e49491cbab6c631e302bb094018fea671757c46f51367e7eb6e2b57b0866214",
+        "size": 2249287
+    },
+    "10 Dzapenys.eap": {
+        "blake3": "d1d01fb5232aeab612272f24a8a69385e84a92647ce5d6073c8d8ee6cad6cf5a",
+        "crc32": "85d9736c",
+        "md5": "0c79a57ae0f05f4bcbfdac43bd54dfcd",
+        "sha1": "b7c75b611f3232c0a54d59ae11e124a118f7b102",
+        "sha256": "eeb16404446ac70abcfce15b5641aeba002efae0733ee938301b11001f27eea9",
+        "size": 2942708
+    },
+    "11 Prehysterci.eap": {
+        "blake3": "db21cc8881569b1723e7c926b2195dee9fbc69243118f92701bcb035840a329a",
+        "crc32": "18bcd2da",
+        "md5": "c07bebd123216fc91c0a681a8f66c3ac",
+        "sha1": "313ac229ede5cf4953397a3120af9df62df07b10",
+        "sha256": "24ca4ec57f58726cd570556476098c27186cb3b9e923339101945b43f68c21cc",
+        "size": 2637122
+    },
+    "12 Jaxvinsko.eap": {
+        "blake3": "a743b4f1bfbfedbbe7a8c3290736ae2c428d976d57d5b27ba8fc6dd5a7988fe6",
+        "crc32": "a4c16e5f",
+        "md5": "436ce70c22e111e192984501a029d3ed",
+        "sha1": "4ede7bb28898f3bbd26eec5effcb2f6cbf6a60ac",
+        "sha256": "668f8cbd9aa7e2dc179c64e5d83e95d6016af85fcf2da57e319d29040d188ba6",
+        "size": 3220251
+    },
+    "13 Toexiq.eap": {
+        "blake3": "b1f2634ef7acbfd73bdad9f9a94a8e74760e5efbcd1cfb0fbfb5b3cb18124f40",
+        "crc32": "e03d967a",
+        "md5": "aa1cd12bf303638b08c90e9c4d6422ff",
+        "sha1": "7926db108eaa5799c5b2e5b9e5bea34561ed8ab0",
+        "sha256": "64338a9263486119088dcbb47fb846d2982701925ff46a0e73a083826c9fa8ba",
+        "size": 6196133
+    },
+    "14 Poszukaj zabawki.eap": {
+        "blake3": "882689a698b1c6cf0b838d45471967cd3f41efd09e2ad7d2f7940f889a6d13f2",
+        "crc32": "8c08cea2",
+        "md5": "8f216d420359e1928a388e8dd5bffa31",
+        "sha1": "dcfce49772d935a3c90d48981ae607a73f245fd2",
+        "sha256": "8a769b1b0c6cc2f19f62eff783d44083c333cce749703e2ec7a48f6b3cf022c1",
+        "size": 3819404
+    },
+    "15 Die Pirateninsel.eap": {
+        "blake3": "cd95dd5d9b3bb37932e96f4122b502fa17cba4909338125ec3877e949e563235",
+        "crc32": "8d93dfc1",
+        "md5": "ea3d7b490bfd14d1c3e11d792421059e",
+        "sha1": "e26b6f0e6d2b7df0030957bb6613d0ef1f0020dd",
+        "sha256": "5041d84b47cbcbc7f1ff3740298ff82730011aa980ce4e08ebdaadf5d0d21f4b",
+        "size": 1899981
+    },
+    "16 Sous La Mer.eap": {
+        "blake3": "573def5ec63ae44a0e257b94305df80dc66d8803508db9aaf342474ef82b8daa",
+        "crc32": "5d90a75c",
+        "md5": "cc546b0540a87a5d65933a1b0a974260",
+        "sha1": "517562a9ad77067248d963b311c610047648cff4",
+        "sha256": "0e1a99bbe584c715ba2f509ef76b470f813b96968dbb2f838aedd4e13a93a991",
+        "size": 2392336
+    },
+    "17 Zimomriavkovska Lhota.eap": {
+        "blake3": "d99bf02f3cd335f2785c13d0ec1f9026e8fbd5fcc89c0c445d9d40c550c4a47d",
+        "crc32": "516a1e35",
+        "md5": "175931cb7d7ed752276c003af09f0b23",
+        "sha1": "23fa58f3de1ddb996faf287c18e7d230eb12e9ec",
+        "sha256": "801c0a102924a9da2801ec9ec8120b1ab4847987b6d4dfb9e9437b1c65db9945",
+        "size": 1708359
+    },
+    "18 Ciao Fantasia.eap": {
+        "blake3": "eef36ed8c35d1908360b57250a2a60638e4a7ca999255b9d5cb98ded8c553dbc",
+        "crc32": "c9be6c40",
+        "md5": "ad25de8f19553a482986448f4981f0c7",
+        "sha1": "0c43b9aa2baf7426845b3363fdf9ff536d089434",
+        "sha256": "50ea3972e56c428b05d9eb33084b67612c1e5024fb7a51078163c0891449de89",
+        "size": 3717704
+    },
+    "19 Vesmirnoyes.eap": {
+        "blake3": "f9c9d58df30063c89a9b62ce5b247fbc59bbde35f016c87c4768c3c784990656",
+        "crc32": "dd6161c4",
+        "md5": "9f67cfbda683b57b7a0fd0b022ff9d04",
+        "sha1": "940d37b6cb334add6ae2c83229848c5a9af57e78",
+        "sha256": "bba2b604503b534c5b3b37a90c7444883a4e31160db6aab3e0c4d3ea26684d50",
+        "size": 7503600
+    },
     "2 pevnosti.eap": {
         "blake3": "34aa760ef00f8a8ddab98e4e486a5f7169f07208fa9b858c2688dadfa8a5fa27",
         "crc32": "f165c528",
@@ -46,6 +174,54 @@
         "sha1": "b090c3e4974de961c25424514cdc4aab285e6bbd",
         "sha256": "11fc5b3ef8f0e09f510d2ee9e6a0b31e3089a8c24c022a27bddab0439e431846",
         "size": 1746844
+    },
+    "20 Litomyslove.eap": {
+        "blake3": "e91564fc105eb1a352b776f7c2760186a907e50fe05431d18f6b9dbe97923e2b",
+        "crc32": "04706513",
+        "md5": "b22de1ab34a69cc322ce33b72527e144",
+        "sha1": "39855b35d7df2aac5707c47b6d9ae1bd8a6408be",
+        "sha256": "21924a0684e39807b3c03d48496aaf7405502a826f5f4eff08c225f8a6b3231c",
+        "size": 3922672
+    },
+    "21 Vanoce.eap": {
+        "blake3": "7613d60c08dabd0b917b8ed674247b78e3fe01d4f0f94b44e82361d2870eb05f",
+        "crc32": "485e4437",
+        "md5": "d8517050247800e5b1855feb5d8296fc",
+        "sha1": "2845fef734fbd7d18017147277d7fff1b9ec41d7",
+        "sha256": "67555322ed5de7492b9ef33fad4c820e1b56266df19a5f1504a655995444a1a0",
+        "size": 2679625
+    },
+    "22 Cesky venkov.eap": {
+        "blake3": "3b8be08724b0e06eb7a35e49aa7b4241b5c0530b8e801a3e8699224ee00225c2",
+        "crc32": "757e85ba",
+        "md5": "c2e8e23ab7eee4eb82c3a06716318352",
+        "sha1": "3aa84bfd9e37461d1f269767cd86d0d4350ea7fc",
+        "sha256": "500c520ad98568f2ee3878d59de48e354c46a0d8a04538362ac386945316db9b",
+        "size": 4016045
+    },
+    "23 Krajina zomby.eap": {
+        "blake3": "a68b05092ee9229b1cd177bad9ef166fa4f95e5e8ed21516677c7d1d6e67b7fc",
+        "crc32": "d9644564",
+        "md5": "3b827f8e868b012ed5fc6b67e18d8686",
+        "sha1": "003e668a268c404cbb044d722edbc7e358dff7d9",
+        "sha256": "177c72debba2d6121adab6a19073f5c5e69e680b4e43fc9bbfefb74982a28696",
+        "size": 6163681
+    },
+    "24 Kdo te ore more.eap": {
+        "blake3": "a02f26fc8d2ebe360d1149165b8b6650f1f5b4c4c1f3f058f4ad7caef2c33a8e",
+        "crc32": "0f2b8086",
+        "md5": "96bd1b570f20ae2b697ac5c67cd79c7e",
+        "sha1": "a17fd88ba143fa0352aea4a66c9e0345ad9631e8",
+        "sha256": "f91398205b303271fe4db1143d43b6c23a6cec055d29b6a666f389f9d2fc92ae",
+        "size": 4826367
+    },
+    "25 Chrptn bzbrunk a bwruf.eap": {
+        "blake3": "67a9e497b88d5892f96b4473ba01e41a94ee8e61cad0cb3fa51fc4fb7c95233b",
+        "crc32": "24fdab5c",
+        "md5": "9cf8dc1ac6c21357a97822d489d639da",
+        "sha1": "8fcb64f40fe01d6044cd8521e61bd979b327fdf3",
+        "sha256": "999619031c177d5d88385e4de209ae1d7db1124ed18d436bec0a41f182a8e827",
+        "size": 3977871
     },
     "2_kryty.eap": {
         "blake3": "2c2f3384b78199fc6989ed643da2b3e2209e0b4eb98e4a70e4833725f6687390",
@@ -1655,6 +1831,14 @@
         "sha256": "980b91ca30fe91db6beebdec2de7f2de25187ab96afd04bf9002d149b2010d02",
         "size": 118629
     },
+    "Letiste.eap": {
+        "blake3": "aeef186a7a96a4cf288addfb55b2e08a6b5f3a9cc6236104386a978cc34acac6",
+        "crc32": "2f43b719",
+        "md5": "9781709fb81df2cb9b88be02a1a5bfdb",
+        "sha1": "ebda11c5e9a0c1b685110835ae7e43e46f734893",
+        "sha256": "b91d97cfc5fef4f1e21e60ebeb7579af4261a4cb8bd4fd08369c65693b3cd022",
+        "size": 11516764
+    },
     "Level Mix.eap": {
         "blake3": "90aef765b901d62e924bfd418e3319941622c150d4efcadd2289871b9440da52",
         "crc32": "a3e9f431",
@@ -2550,6 +2734,14 @@
         "sha1": "621caa69f187c5861183b380a75654ec8b6661ab",
         "sha256": "fd2612c5675c161d64b2f49f7bd25d0114aaf87616ddc8b735259f559634512a",
         "size": 3171919
+    },
+    "SoftCore.eap": {
+        "blake3": "fffa719d91198641c05c39c621a9eccb42242b3610dfb1a3691672683f560087",
+        "crc32": "1d031f63",
+        "md5": "ef93ba2714596db951e9733753e067bd",
+        "sha1": "8143f39ff43d6108f969494b48a738dba46819e4",
+        "sha256": "5ae0eede7f30b69a4b3b62670e10855bf03984f2d22a60ea40b9fd9c6934be3e",
+        "size": 4818829
     },
     "Spektrum.eap": {
         "blake3": "f57ac5ea5cc8bcab22dc6dd6a7291d82f8cba5b2d702a7a6cfc621d95d403b4c",
@@ -3622,6 +3814,14 @@
         "sha1": "4e2abdcf11f16b785b243ba6203d3dcabaea7450",
         "sha256": "0989adf248670d9f506bb943f80c91e9ca9e01d253722c2febe303cbf1ab2550",
         "size": 3995098
+    },
+    "bulánčí Pláš.eap": {
+        "blake3": "c83a64cc8b1a72fc0cdce51a46885906ece0dc00a5d945c9b8055fb403bea929",
+        "crc32": "906aa10d",
+        "md5": "3ea7b8433a0669da1cd81bf48702fa32",
+        "sha1": "e20ca8e0f5431461aefe9141fb922582bd52c2a2",
+        "sha256": "d9a11ee8e589e300f8fcc5136f8a3d620461f187895300412a15411f5fb85aa7",
+        "size": 8437642
     },
     "bungr.eap": {
         "blake3": "dd6f6d9c0817f5bf683a13e6e611389fc3df80db4d9dbe3c6050f7183b64e484",
