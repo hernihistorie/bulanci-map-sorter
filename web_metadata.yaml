@@ -714,8 +714,8 @@ bulanci.ezin.cz:
 - canon_url: "https://web.archive.org/web/20070629203033/http://bulanci.ezin.cz/"
 - description_cs: Fanouškovská stránka významná zejména proto, že patřila mezi hlavní distribuční místa map do hry <i>Bulánci</i>. Zároveň sloužila jako prezentační platforma bulánčího klanu Klan DrM.
 - description_en: A fan website notable primarily for being one of the main distribution points for maps for <i>Bulánci</i>. It also served as a platform for showcasing the activities of the Bulánci clan known as Klan DrM.
-- startYear: 2007
-  source: wbm
+- startYear: 2002
+  source: author
 - endYear: 2008
   source: web
 - service: ic
